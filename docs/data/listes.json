@@ -1,5 +1,28 @@
 [
   {
+    "id": "cnam-2026-27-a3-kraus-2026-12-02",
+    "dateSeance": "2026-12-02",
+    "aApprendrePour": "2026-12-11",
+    "annee": "A3",
+    "prof": "A. Kraus",
+    "promo": "2026-27",
+    "mots": [
+      { "en": "With all due respect", "fr": "Avec tout le respect que je vous dois" },
+      { "en": "Have a go at it", "fr": "Essaye ça" },
+      { "en": "Give or take a few miles", "fr": "À quelques miles près" },
+      { "en": "To get up to speed", "fr": "Se mettre à jour" },
+      { "en": "To stay put", "fr": "Rester en place" },
+      { "en": "The peak", "fr": "Le pic" },
+      { "en": "To have a knack for something", "fr": "Avoir une facilité pour quelque chose" },
+      { "en": "Y’all", "fr": "Vous tous (= you all)" },
+      { "en": "A double-edged sword", "fr": "Une épée à double tranchant" },
+      { "en": "To get engaged", "fr": "Se fiancer" },
+      { "en": "Atta girl", "fr": "C’est bien ma cocotte" },
+      { "en": "We’re on the same page", "fr": "On est d’accord" },
+      { "en": "Tremendous", "fr": "Incroyable" }
+    ]
+  },
+  {
     "id": "cnam-2026-27-a1-kraus-2026-10-30",
     "dateSeance": "2026-10-30",
     "aApprendrePour": "2026-11-13",
