@@ -16,6 +16,9 @@ const NOMBRES = {
 // Le chiffre écrit en lettres vaut le chiffre, sauf l'article en tête (« un vêtement »).
 const enChiffres = (texte) => texte.replace(/(?<=\S\s+)([a-zéè]+)\b/g, (mot) => (mot in NOMBRES ? String(NOMBRES[mot]) : mot));
 
+// Préposition restée seule en fin de réponse : « to have a knack for » vaut « … for something ».
+const PREPOSITION_FINALE = /\s+(?:for|with|of|to|about|on|at|pour|avec|de|à|sur)$/;
+
 function simplifier(texte) {
   return enChiffres(texte
     .toLowerCase()
@@ -27,6 +30,7 @@ function simplifier(texte) {
     .replace(/\s+/g, ' ')
     .trim()
     .replace(ARTICLES, '')
+    .replace(PREPOSITION_FINALE, '')
     .trim();
 }
 
